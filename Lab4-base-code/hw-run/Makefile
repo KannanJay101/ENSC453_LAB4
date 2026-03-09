@@ -19,7 +19,7 @@ CXX := g++
 # Source files
 KERNEL_SRC := mm.cpp
 KERNEL_HDR := mm.h
-HOST_SRC   := host.cpp xcl2.cpp
+HOST_SRC   := host.cpp xcl2.hpp
 
 # Build directories
 TEMP_DIR  := _x.$(TARGET)
