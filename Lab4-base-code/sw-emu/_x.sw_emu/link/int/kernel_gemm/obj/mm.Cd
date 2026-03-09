@@ -1,0 +1,8 @@
+obj/mm.o: \
+ /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/xo/kernel_gemm/kernel_gemm/cpu_sources/mm.cpp \
+ /usr/include/stdc-predef.h \
+ /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.h
+
+/usr/include/stdc-predef.h:
+
+/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.h:

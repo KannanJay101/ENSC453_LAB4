@@ -1,0 +1,3 @@
+
+×
+v++_compile_kernel_gemm$93fc5f00-264b-47b2-933b-5036cb1dedf4™v++  -t sw_emu --platform xilinx_u50_gen3x16_xdma_201920_3 --save-temps -I. -g -c -k kernel_gemm --temp_dir _x.sw_emu -o _x.sw_emu/kernel_gemm.xo mm.cpp *‡"‚/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/reports/kernel_gemm/v++_compile_kernel_gemm_guidance.html2p"l/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/v++_compile_kernel_gemm_guidance.pb

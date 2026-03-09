@@ -14,7 +14,7 @@
 # limitations under the License.
 # makefile-generator v1.0.3
 #
-# Points to top directory of Git repository
+# Points to top directory of Git repository 
 COMMON_REPO ?= ./
 PWD = $(shell readlink -f .)
 XF_PROJ_ROOT = $(shell readlink -f $(COMMON_REPO))

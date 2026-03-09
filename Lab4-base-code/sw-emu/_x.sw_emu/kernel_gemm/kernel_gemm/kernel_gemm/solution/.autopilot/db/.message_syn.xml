@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Messages>
+	<Message severity="INFO" prefix="[HLS 200-111]" key="HLS_111_966" tag="RUNTIME" content="Finished File checks and directory preparation: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 166.920 MB." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-10]" key="HLS_10_1312" tag="" content="Analyzing design file &apos;/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.cpp&apos; ..." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-111]" key="HLS_111_966" tag="RUNTIME" content="Finished Source Code Analysis and Preprocessing: CPU user time: 0.18 seconds. CPU system time: 0.1 seconds. Elapsed time: 0.14 seconds; current allocated memory: 167.589 MB." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-777]" key="HLS 200-777" tag="" content="Using interface defaults for &apos;Vitis&apos; flow target." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 214-186]" key="HLS 214-186" tag="" content="Unrolling loop &apos;COMP_K&apos; (/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.cpp:84:21) in function &apos;compute_tile&apos; completely with a factor of 64 (/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.cpp:84:21)" resolution=""/>
+	<Message severity="INFO" prefix="[HLS 214-178]" key="HLS 214-178" tag="" content="Inlining function &apos;load_C_scale(float*, float (*) [64], int, int, int, int, float)&apos; into &apos;kernel_gemm&apos; (/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.cpp:101:0)" resolution=""/>
+	<Message severity="INFO" prefix="[HLS 214-178]" key="HLS 214-178" tag="" content="Inlining function &apos;store_tile(float*, float (*) [64], int, int, int, int)&apos; into &apos;kernel_gemm&apos; (/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/mm.cpp:101:0)" resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-111]" key="HLS_111_966" tag="RUNTIME" content="Finished Compiling Optimization and Transform: CPU user time: 2.41 seconds. CPU system time: 0.22 seconds. Elapsed time: 2.14 seconds; current allocated memory: 168.965 MB." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-111]" key="HLS_111_966" tag="RUNTIME" content="Finished Checking Pragmas: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 168.982 MB." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-1493]" key="HLS 200-1493" tag="" content="Running only source code synthesis checks, skipping scheduling and RTL generation." resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-111]" key="HLS_111_966" tag="RUNTIME" content="Finished Command csynth_design CPU user time: 2.61 seconds. CPU system time: 0.32 seconds. Elapsed time: 2.28 seconds; current allocated memory: 168.955 MB." resolution=""/>
+</Messages>

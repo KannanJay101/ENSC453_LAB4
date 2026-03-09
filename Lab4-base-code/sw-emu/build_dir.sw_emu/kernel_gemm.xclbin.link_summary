@@ -1,0 +1,514 @@
+<ENTRY>
+{
+ "thisFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/build_dir.sw_emu/kernel_gemm.xclbin.link_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:40 2026",
+ "timestampMillis": "1772661400639",
+ "buildStep": {
+  "cmdId": "385efa89-3512-4de0-b0a6-4c5c2b3582b5",
+  "name": "v++",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/link.steps.log",
+  "commandLine": "/mnt/share/tools/Xilinx/Vitis/2020.2/bin/unwrapped/lnx64.o/v++  --xp \"vivado_prop:run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\" --xp \"misc:report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\" --xp \"misc:report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\" -t sw_emu --platform xilinx_u50_gen3x16_xdma_201920_3 --save-temps -I. -g -l --temp_dir _x.sw_emu -o build_dir.sw_emu/kernel_gemm.xclbin _x.sw_emu/kernel_gemm.xo ",
+  "args": [
+   "-t",
+   "sw_emu",
+   "--platform",
+   "xilinx_u50_gen3x16_xdma_201920_3",
+   "--save-temps",
+   "-I.",
+   "-g",
+   "-l",
+   "--temp_dir",
+   "_x.sw_emu",
+   "-o",
+   "build_dir.sw_emu/kernel_gemm.xclbin",
+   "_x.sw_emu/kernel_gemm.xo"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:40 2026",
+ "timestampMillis": "1772661400639",
+ "status": {
+  "cmdId": "385efa89-3512-4de0-b0a6-4c5c2b3582b5",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Wed Mar  4 13:56:43 2026",
+ "timestampMillis": "1772661403434",
+ "buildSummary": {
+  "hardwarePlatform": "xilinx_u50_gen3x16_xdma_201920_3.xpfm",
+  "hardwareDsa": "hw.xsa",
+  "platformDirectory": "/opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_201920_3",
+  "runtime": "OpenCL",
+  "systemConfig": "Linux",
+  "flow": "BF_LINK",
+  "target": "TT_SW_EMU",
+  "binaryContainer": {
+   "base": {
+    "type": "BT_UKNOWN",
+    "name": "kernel_gemm",
+    "file": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/build_dir.sw_emu/kernel_gemm.xclbin",
+    "reports": [],
+    "uuid": ""
+   },
+   "kernels": []
+  },
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "kernel_gemm",
+     "file": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/kernel_gemm.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/xo/kernel_gemm/kernel_gemm/cpu_sources/mm.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [
+     "kernel_gemm_1"
+    ],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "Vitis V++ Compiler Release 2020.2. SW Build (by xbuild) on 2020-11-18-05:13:29"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:43 2026",
+ "timestampMillis": "1772661403441",
+ "buildStep": {
+  "cmdId": "47b8bbf3-703f-492d-8d90-fead726b096e",
+  "name": "regiongen",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_regiongen.log",
+  "commandLine": "/mnt/share/tools/Xilinx/Vitis/2020.2/bin/../runtime/bin/regiongen_new -v -m /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm.xml -t alg -o xcl_top",
+  "args": [
+   "-v",
+   "-m",
+   "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm.xml",
+   "-t",
+   "alg",
+   "-o",
+   "xcl_top"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:43 2026",
+ "timestampMillis": "1772661403441",
+ "status": {
+  "cmdId": "47b8bbf3-703f-492d-8d90-fead726b096e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:44 2026",
+ "timestampMillis": "1772661404841",
+ "status": {
+  "cmdId": "47b8bbf3-703f-492d-8d90-fead726b096e",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:44 2026",
+ "timestampMillis": "1772661404842",
+ "buildStep": {
+  "cmdId": "10ac8ba4-f856-43f3-b03e-85b003c1bea6",
+  "name": "gcc",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm/kernel_gemm_kernel_gcc.log",
+  "commandLine": "/mnt/share/tools/Xilinx/Vivado/2020.2/tps/lnx64/gcc-6.2.0/bin/gcc -I . -I /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../include -I /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/auto_cc/include -I /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../common/technology/autopilot/opencl -I /mnt/share/tools/Xilinx/Vitis/2020.2/bin/../common/technology/autopilot/opencl -I /usr/include/x86_64-linux-gnu -std=c++14 -g -I /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu -g -fPIC -g -c -DHLS_STREAM_THREAD_SAFE -MD -MT obj/mm.o -MP -MF obj/mm.Cd /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/xo/kernel_gemm/kernel_gemm/cpu_sources/mm.cpp -o obj/mm.o",
+  "args": [
+   "-I",
+   ".",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../include",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/auto_cc/include",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../common/technology/autopilot/opencl",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis/2020.2/bin/../common/technology/autopilot/opencl",
+   "-I",
+   "/usr/include/x86_64-linux-gnu",
+   "-std=c++14",
+   "-g",
+   "-I",
+   "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu",
+   "-g",
+   "-fPIC",
+   "-g",
+   "-c",
+   "-DHLS_STREAM_THREAD_SAFE",
+   "-MD",
+   "-MT",
+   "obj/mm.o",
+   "-MP",
+   "-MF",
+   "obj/mm.Cd",
+   "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/xo/kernel_gemm/kernel_gemm/cpu_sources/mm.cpp",
+   "-o",
+   "obj/mm.o"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:44 2026",
+ "timestampMillis": "1772661404842",
+ "status": {
+  "cmdId": "10ac8ba4-f856-43f3-b03e-85b003c1bea6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:45 2026",
+ "timestampMillis": "1772661405398",
+ "status": {
+  "cmdId": "10ac8ba4-f856-43f3-b03e-85b003c1bea6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:45 2026",
+ "timestampMillis": "1772661405398",
+ "buildStep": {
+  "cmdId": "aaf9e7ec-317d-43d7-a94b-75272523192d",
+  "name": "ar",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm/kernel_gemm_ar.log",
+  "commandLine": "/mnt/share/tools/Xilinx/Vivado/2020.2/tps/lnx64/binutils-2.26/bin/ar -cr /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm/kernel_gemm.csim_cu.a /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm/obj/mm.o",
+  "args": [
+   "-cr",
+   "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm/kernel_gemm.csim_cu.a",
+   "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm/obj/mm.o"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:45 2026",
+ "timestampMillis": "1772661405399",
+ "status": {
+  "cmdId": "aaf9e7ec-317d-43d7-a94b-75272523192d",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:45 2026",
+ "timestampMillis": "1772661405428",
+ "status": {
+  "cmdId": "aaf9e7ec-317d-43d7-a94b-75272523192d",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:45 2026",
+ "timestampMillis": "1772661405429",
+ "buildStep": {
+  "cmdId": "cbcfed3e-c9cf-4e08-b0c7-a60d0960afe3",
+  "name": "g++",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_xcl_top_gpp.log",
+  "commandLine": "/usr/bin/env PATH=/usr/bin:/bin g++ -I . -I /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../include -I /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../common/technology/autopilot/opencl -I /mnt/share/tools/Xilinx/Vitis/2020.2/bin/../common/technology/autopilot/opencl -I /mnt/share/tools/Xilinx/Vitis/2020.2/bin/../data/emulation/include -I /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/auto_cc/include -fPIC -g -DHLS_STREAM_THREAD_SAFE -std=c++14 -fpermissive -c -MD -MT obj/xcl_top.o -MP -MF obj/xcl_top.CXXd xcl_top.cpp -o obj/xcl_top.o",
+  "args": [
+   "PATH=/usr/bin:/bin",
+   "g++",
+   "-I",
+   ".",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../include",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../common/technology/autopilot/opencl",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis/2020.2/bin/../common/technology/autopilot/opencl",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis/2020.2/bin/../data/emulation/include",
+   "-I",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/auto_cc/include",
+   "-fPIC",
+   "-g",
+   "-DHLS_STREAM_THREAD_SAFE",
+   "-std=c++14",
+   "-fpermissive",
+   "-c",
+   "-MD",
+   "-MT",
+   "obj/xcl_top.o",
+   "-MP",
+   "-MF",
+   "obj/xcl_top.CXXd",
+   "xcl_top.cpp",
+   "-o",
+   "obj/xcl_top.o"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:45 2026",
+ "timestampMillis": "1772661405430",
+ "status": {
+  "cmdId": "cbcfed3e-c9cf-4e08-b0c7-a60d0960afe3",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406176",
+ "status": {
+  "cmdId": "cbcfed3e-c9cf-4e08-b0c7-a60d0960afe3",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406177",
+ "buildStep": {
+  "cmdId": "0554b628-8422-4f32-9685-66bc56a2f9d2",
+  "name": "g++",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_top_gpp.log",
+  "commandLine": "/usr/bin/env PATH=/usr/bin:/bin g++ -fPIC -DHLS_STREAM_THREAD_SAFE -std=c++14 -Wall -shared -Wl,--whole-archive,-soname,kernel_gemm.so -o kernel_gemm.so kernel_gemm/kernel_gemm.csim_cu.a obj/xcl_top.o -Wl,--no-whole-archive -Wl,--as-needed -L /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lib/lnx64.o -lhlsmathsim -L /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fpo_v7_0 -lgmp -lmpfr -lIp_floating_point_v7_0_bitacc_cmodel -Wl,-rpath,/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fpo_v7_0 -L /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fft_v9_1 -lIp_xfft_v9_1_bitacc_cmodel -L /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fir_v7_0 -lgmp -lIp_fir_compiler_v7_2_bitacc_cmodel -L /mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/lib/csim -lhlsmc++-GCC46 -L /mnt/share/tools/Xilinx/Vivado/2020.2/tps/lnx64/gcc-6.2.0/bin/../lib/gcc/x86_64-pc-linux-gnu/6.2.0/ -lgcov",
+  "args": [
+   "PATH=/usr/bin:/bin",
+   "g++",
+   "-fPIC",
+   "-DHLS_STREAM_THREAD_SAFE",
+   "-std=c++14",
+   "-Wall",
+   "-shared",
+   "-Wl,--whole-archive,-soname,kernel_gemm.so",
+   "-o",
+   "kernel_gemm.so",
+   "kernel_gemm/kernel_gemm.csim_cu.a",
+   "obj/xcl_top.o",
+   "-Wl,--no-whole-archive",
+   "-Wl,--as-needed",
+   "-L",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lib/lnx64.o",
+   "-lhlsmathsim",
+   "-L",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fpo_v7_0",
+   "-lgmp",
+   "-lmpfr",
+   "-lIp_floating_point_v7_0_bitacc_cmodel",
+   "-Wl,-rpath,/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fpo_v7_0",
+   "-L",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fft_v9_1",
+   "-lIp_xfft_v9_1_bitacc_cmodel",
+   "-L",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/tools/fir_v7_0",
+   "-lgmp",
+   "-lIp_fir_compiler_v7_2_bitacc_cmodel",
+   "-L",
+   "/mnt/share/tools/Xilinx/Vitis_HLS/2020.2/bin/../lnx64/lib/csim",
+   "-lhlsmc++-GCC46",
+   "-L",
+   "/mnt/share/tools/Xilinx/Vivado/2020.2/tps/lnx64/gcc-6.2.0/bin/../lib/gcc/x86_64-pc-linux-gnu/6.2.0/",
+   "-lgcov"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406177",
+ "status": {
+  "cmdId": "0554b628-8422-4f32-9685-66bc56a2f9d2",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406274",
+ "status": {
+  "cmdId": "0554b628-8422-4f32-9685-66bc56a2f9d2",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406278",
+ "report": {
+  "path": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_xml.rtd",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "XCLBIN_INFO"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406280",
+ "buildStep": {
+  "cmdId": "6c065308-2277-4ade-9adb-149fd4ab808b",
+  "name": "xclbinutil",
+  "logFile": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_xclbinutil.log",
+  "commandLine": "/mnt/share/tools/Xilinx/Vitis/2020.2/bin/xclbinutil --add-section BITSTREAM:RAW:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm.so --force --target sw_emu --add-section CLOCK_FREQ_TOPOLOGY:JSON:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_xml.rtd --add-section BUILD_METADATA:JSON:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_build.rtd --add-section EMBEDDED_METADATA:RAW:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm.xml --add-section DEBUG_DATA:RAW:/dev/null --output /local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/build_dir.sw_emu/kernel_gemm.xclbin",
+  "args": [
+   "--add-section",
+   "BITSTREAM:RAW:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm.so",
+   "--force",
+   "--target",
+   "sw_emu",
+   "--add-section",
+   "CLOCK_FREQ_TOPOLOGY:JSON:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_xml.rtd",
+   "--add-section",
+   "BUILD_METADATA:JSON:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm_build.rtd",
+   "--add-section",
+   "EMBEDDED_METADATA:RAW:/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/link/int/kernel_gemm.xml",
+   "--add-section",
+   "DEBUG_DATA:RAW:/dev/null",
+   "--output",
+   "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/build_dir.sw_emu/kernel_gemm.xclbin"
+  ],
+  "iniFiles": [],
+  "cwd": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406280",
+ "status": {
+  "cmdId": "6c065308-2277-4ade-9adb-149fd4ab808b",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406302",
+ "status": {
+  "cmdId": "6c065308-2277-4ade-9adb-149fd4ab808b",
+  "state": "CS_FAILED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406394",
+ "report": {
+  "path": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/reports/link/v++_link_kernel_gemm_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406394",
+ "report": {
+  "path": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/v++_link_kernel_gemm_guidance.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406395",
+ "report": {
+  "path": "/local-scratch/localhome/kja56/Documents/Lab4-base-code/sw-emu/_x.sw_emu/logs/optraceViewer.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "OPERATION_TRACE"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar  4 13:56:46 2026",
+ "timestampMillis": "1772661406396",
+ "status": {
+  "cmdId": "385efa89-3512-4de0-b0a6-4c5c2b3582b5",
+  "state": "CS_FAILED"
+ }
+}
+</ENTRY>

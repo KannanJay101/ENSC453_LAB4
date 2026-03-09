@@ -2,7 +2,7 @@
 # The following parameters are assigned with default values. These parameters can
 # be overridden through the make command line
 #+-------------------------------------------------------------------------------
-
+SHELL := /bin/bash
 DEBUG := no
 
 #Generates debug summary report
