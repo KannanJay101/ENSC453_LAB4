@@ -19,7 +19,7 @@ CXX := g++
 # Source files
 KERNEL_SRC := mm.cpp
 KERNEL_HDR := mm.h
-HOST_SRC   := host.cpp
+HOST_SRC   := host.cpp xcl2.cpp
 
 # Build directories
 TEMP_DIR  := _x.$(TARGET)
@@ -63,7 +63,7 @@ $(XCLBIN): $(XO)
 
 # ---- host compilation ----
 $(HOST_EXE): $(HOST_SRC) $(KERNEL_HDR)
-	$(CXX) -o $@ $< $(CXXFLAGS) $(LDFLAGS)
+	$(CXX) -o $@ $(HOST_SRC) $(CXXFLAGS) -I. $(LDFLAGS)
 
 # ---- run on FPGA ----
 run: all
